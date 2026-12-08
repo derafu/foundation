@@ -29,7 +29,7 @@
         "derafu/form": "dev-main",
         "derafu/http": "dev-main",
         "derafu/kernel": "dev-main",
-        "derafu/markdown": "^2.1",
+        "derafu/markdown": "^2.3",
         "derafu/renderer": "dev-main",
         "derafu/routing": "dev-main",
         "derafu/session": "dev-main",
@@ -37,10 +37,10 @@
         "derafu/translation": "dev-main",
         "derafu/twig": "dev-main",
         "derafu/twig-components": "dev-main",
-        "guzzlehttp/guzzle": "^7.16",
+        "guzzlehttp/guzzle": "^7.17",
         "mpdf/mpdf": "^8.3",
-        "symfony/cache": "^8.1",
-        "symfony/yaml": "^8.1",
+        "symfony/cache": "^8.2",
+        "symfony/yaml": "^8.2",
         "utopia-php/openapi": "^0.2"
     },
     "suggest": {
@@ -48,8 +48,8 @@
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.95",
-        "phpstan/phpstan": "^2.3",
-        "phpunit/phpunit": "^13.4"
+        "phpstan/phpstan": "^2.4",
+        "phpunit/phpunit": "^13.5"
     },
     "scripts": {
         "tests": "vendor/bin/phpunit --configuration=phpunit.xml",
